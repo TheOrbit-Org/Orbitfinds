@@ -69,13 +69,19 @@ export function LandingPage() {
   const [query, setQuery] = useState("");
   const [trending, setTrending] = useState<TrendingResponse | null>(null);
   const [categories, setCategories] = useState<CategoryItem[]>([]);
+  const [totalProjects, setTotalProjects] = useState<number | null>(null);
   const [online, setOnline] = useState<boolean | null>(null);
 
   useEffect(() => {
-    Promise.all([discoveryApi.trending(), discoveryApi.categories()])
-      .then(([feed, categoryResponse]) => {
+    Promise.all([
+      discoveryApi.trending(),
+      discoveryApi.categories(),
+      discoveryApi.search({ limit: 1, page: 1 }),
+    ])
+      .then(([feed, categoryResponse, projectPage]) => {
         setTrending(feed);
         setCategories(categoryResponse.categories.slice(0, 6));
+        setTotalProjects(typeof projectPage.total === "number" ? projectPage.total : null);
         setOnline(true);
       })
       .catch(() => setOnline(false));
@@ -107,7 +113,7 @@ export function LandingPage() {
               <button type="submit">Explore <span>↗</span></button>
             </form>
             <div className="orbit-suggestions"><span>POPULAR</span>{["Local AI", "Analytics", "Free APIs"].map((item) => <Link key={item} href={`/discover?q=${encodeURIComponent(item)}`}>{item}</Link>)}</div>
-            <div className="orbit-live"><span className={online ? "online" : online === false ? "offline" : "pending"} />{online ? "LIVE CATALOG · READY TO EXPLORE" : online === false ? "CATALOG CURRENTLY UNAVAILABLE" : "CONNECTING TO THE LIVE CATALOG"}</div>
+            <div className="orbit-live"><span className={online ? "online" : online === false ? "offline" : "pending"} />{online ? `${totalProjects ? `${totalProjects}+` : "475+"} REPOS & TOOLS · GROWING DAILY · ALL IN ONE PLACE` : online === false ? "CATALOG CURRENTLY UNAVAILABLE" : "475+ REPOS & TOOLS · GROWING DAILY · ALL IN ONE PLACE"}</div>
           </div>
           <TechCityscapeDoodle />
         </section>
