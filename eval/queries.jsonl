@@ -1,0 +1,204 @@
+{"q":"free domains","expected":["freedoms","is-a-dev","duckdns"]}
+{"q":"free subdomains","expected":["freedoms","is-a-dev","duckdns"]}
+{"q":"free domain for portfolio","expected":["freedoms","is-a-dev"]}
+{"q":"free custom subdomain dns","expected":["freedoms","is-a-dev","duckdns"]}
+{"q":"website ke liye free domain","expected":["freedoms","is-a-dev","duckdns"]}
+{"q":"free domins","expected":["freedoms","is-a-dev","duckdns"]}
+{"q":"dynamic dns free","expected":["duckdns","freedoms"]}
+{"q":"ddns","expected":["duckdns"]}
+{"q":"is-a.dev","expected":["is-a-dev"]}
+{"q":"stackryze","expected":["stackryze-freedomains","freedoms"]}
+{"q":"alternative for google photos","expected":["immich","photoprism"]}
+{"q":"alrtenet for ggogle phtos","expected":["immich","photoprism"]}
+{"q":"i want smtg to store my phtos","expected":["immich","photoprism","gallery"]}
+{"q":"photo backup self hosted","expected":["immich","photoprism"]}
+{"q":"photo save karne ka app","expected":["immich","photoprism","gallery"]}
+{"q":"open source gallery backup","expected":["immich","photoprism","gallery"]}
+{"q":"immich","expected":["immich"]}
+{"q":"photoprism","expected":["photoprism"]}
+{"q":"alternate for sky drive","expected":["nextcloud","sharry","rclone"]}
+{"q":"alternate for sky dive","expected":["nextcloud","sharry","rclone"]}
+{"q":"onedrive alternative","expected":["nextcloud","sharry","rclone"]}
+{"q":"google drive self hosted alternative","expected":["nextcloud","sharry","rclone"]}
+{"q":"dropbox alternative open source","expected":["nextcloud","sharry","rclone"]}
+{"q":"cloud storage self hosted","expected":["nextcloud","rclone","restic"]}
+{"q":"store my files privately","expected":["nextcloud","sharry","rclone"]}
+{"q":"crm","expected":["twenty-crm","twenty"]}
+{"q":"something to track my customers and follow ups","expected":["twenty-crm","twenty"]}
+{"q":"salesforce alternative open source","expected":["twenty-crm","twenty"]}
+{"q":"hubspot alternative self hosted","expected":["twenty-crm","twenty"]}
+{"q":"open source crm for sales pipeline","expected":["twenty-crm","twenty"]}
+{"q":"postman alternative","expected":["bruno","hoppscotch","firecamp"]}
+{"q":"something like postman self hosted","expected":["hoppscotch","bruno","firecamp"]}
+{"q":"kuch free wala postman jaisa","expected":["bruno","hoppscotch"]}
+{"q":"api testing client open source","expected":["bruno","hoppscotch","firecamp"]}
+{"q":"rest graphql api client offline","expected":["bruno","hoppscotch"]}
+{"q":"bruno","expected":["bruno"]}
+{"q":"hoppscotch","expected":["hoppscotch"]}
+{"q":"insomnia alternative","expected":["bruno","hoppscotch"]}
+{"q":"notion alternative","expected":["appflowy","logseq","affine"]}
+{"q":"self hosted notion","expected":["appflowy","logseq","affine"]}
+{"q":"open source wiki notes","expected":["appflowy","logseq","affine","memos"]}
+{"q":"obsidian alternative open source","expected":["logseq","appflowy","zennotes"]}
+{"q":"note taking app local first","expected":["logseq","appflowy","memos","zennotes"]}
+{"q":"appflowy","expected":["appflowy"]}
+{"q":"logseq","expected":["logseq"]}
+{"q":"vs code alternative","expected":["vscodium","zed","neovim"]}
+{"q":"vscode without telemetry","expected":["vscodium"]}
+{"q":"fast rust code editor","expected":["zed"]}
+{"q":"terminal code editor vim","expected":["neovim"]}
+{"q":"zed","expected":["zed"]}
+{"q":"vscodium","expected":["vscodium"]}
+{"q":"neovim","expected":["neovim"]}
+{"q":"figma alternative","expected":["penpot","graphite"]}
+{"q":"open source ui design tool","expected":["penpot","openpencil","opendesign"]}
+{"q":"vector graphics editor open source","expected":["graphite","penpot","inkscape"]}
+{"q":"penpot","expected":["penpot"]}
+{"q":"graphite vector","expected":["graphite"]}
+{"q":"discord alternative open source","expected":["spacebar","rusty-teams","buzz"]}
+{"q":"self hosted discord","expected":["spacebar"]}
+{"q":"microsoft teams linux rust client","expected":["rusty-teams"]}
+{"q":"slack alternative for teams and agents","expected":["buzz","spacebar"]}
+{"q":"spacebar","expected":["spacebar"]}
+{"q":"git client desktop","expected":["gitilla","lazygit"]}
+{"q":"gitilla","expected":["gitilla"]}
+{"q":"gitkraken alternative open source","expected":["gitilla","lazygit"]}
+{"q":"sourcetree alternative","expected":["gitilla","lazygit"]}
+{"q":"terminal git tui","expected":["lazygit"]}
+{"q":"lazygit","expected":["lazygit"]}
+{"q":"password manager open source","expected":["bitwarden","keepassxc"]}
+{"q":"1password alternative","expected":["bitwarden","keepassxc"]}
+{"q":"lastpass alternative self hosted","expected":["bitwarden","keepassxc"]}
+{"q":"local password vault","expected":["keepassxc","bitwarden"]}
+{"q":"keepassxc","expected":["keepassxc"]}
+{"q":"local llm runner","expected":["ollama","llama-cpp","open-webui"]}
+{"q":"run ai models offline","expected":["ollama","llama-cpp","open-webui","librechat"]}
+{"q":"chatgpt alternative local","expected":["open-webui","librechat","ollama"]}
+{"q":"ollama","expected":["ollama"]}
+{"q":"open webui","expected":["open-webui"]}
+{"q":"librechat","expected":["librechat"]}
+{"q":"ai workflow automation","expected":["dify","langflow","n8n"]}
+{"q":"dify","expected":["dify"]}
+{"q":"langflow","expected":["langflow"]}
+{"q":"ai browser automation agent","expected":["browser-use","agent-browser","ego-lite"]}
+{"q":"browser use","expected":["browser-use"]}
+{"q":"ai coding agent skills","expected":["superpowers","codex-plugin-cc"]}
+{"q":"chrome devtools mcp","expected":["chrome-devtools-mcp"]}
+{"q":"comfyui image generation","expected":["comfyui"]}
+{"q":"ai image upscaler","expected":["upscayl"]}
+{"q":"upscayl","expected":["upscayl"]}
+{"q":"local voice dictation speech to text","expected":["voiceink","handy","voicebox"]}
+{"q":"voice cloning local","expected":["voicebox"]}
+{"q":"notebooklm alternative open source","expected":["open-notebook"]}
+{"q":"ai search engine videos footage","expected":["orcah-studio"]}
+{"q":"free apis","expected":["public-apis"]}
+{"q":"free developer cloud tiers","expected":["free-for-dev"]}
+{"q":"awesome selfhosted","expected":["awesome-selfhosted"]}
+{"q":"system design interview prep","expected":["system-design-primer"]}
+{"q":"coding roadmap","expected":["developer-roadmap"]}
+{"q":"free programming books","expected":["free-programming-books"]}
+{"q":"build your own x","expected":["build-your-own-x"]}
+{"q":"machine learning systems textbook","expected":["cs249r-book","cs249r_book"]}
+{"q":"uptime monitoring","expected":["uptime-kuma","signoz"]}
+{"q":"apna server monitor karne ka tool","expected":["uptime-kuma","btop","signoz"]}
+{"q":"status page self hosted","expected":["uptime-kuma"]}
+{"q":"datadog alternative open source","expected":["signoz","netdata"]}
+{"q":"signoz","expected":["signoz"]}
+{"q":"uptime kuma","expected":["uptime-kuma"]}
+{"q":"reverse proxy https automatic","expected":["caddy","traefik"]}
+{"q":"caddy","expected":["caddy"]}
+{"q":"traefik","expected":["traefik"]}
+{"q":"heroku alternative self hosted","expected":["coolify"]}
+{"q":"vercel alternative self hosted","expected":["coolify"]}
+{"q":"coolify","expected":["coolify"]}
+{"q":"backup tool encrypted","expected":["restic","backrest"]}
+{"q":"restic","expected":["restic"]}
+{"q":"game launcher linux","expected":["heroic-games-launcher","lutris"]}
+{"q":"epic games launcher alternative","expected":["hydra","hydra-launcher","opengame","lutris"]}
+{"q":"minecraft launcher open source","expected":["prism-launcher","prismlauncher"]}
+{"q":"emulator frontend retroarch","expected":["retroarch"]}
+{"q":"ps2 emulator","expected":["pcsx2"]}
+{"q":"gamecube wii emulator","expected":["dolphin"]}
+{"q":"open source game engine","expected":["godot","bevy"]}
+{"q":"godot","expected":["godot"]}
+{"q":"bevy rust game engine","expected":["bevy"]}
+{"q":"game server panel","expected":["pterodactyl","panel"]}
+{"q":"fps overlay linux gaming","expected":["mangohud"]}
+{"q":"save game backup manager","expected":["ludusavi"]}
+{"q":"mod manager nexus","expected":["modorganizer","vortex"]}
+{"q":"network scanner","expected":["nmap","wireshark"]}
+{"q":"vulnerability scanner templates","expected":["nuclei"]}
+{"q":"subdomain enumeration recon","expected":["subfinder"]}
+{"q":"siem security monitoring","expected":["wazuh","crowdsec"]}
+{"q":"secret scanner git","expected":["gitleaks","trufflehog"]}
+{"q":"web security proxy dast","expected":["zaproxy"]}
+{"q":"ai pentesting agent","expected":["strix"]}
+{"q":"fraud abuse security framework","expected":["tirreno"]}
+{"q":"nmap","expected":["nmap"]}
+{"q":"wireshark","expected":["wireshark"]}
+{"q":"wazuh","expected":["wazuh"]}
+{"q":"gitleaks","expected":["gitleaks"]}
+{"q":"trufflehog","expected":["trufflehog"]}
+{"q":"serverless postgres database","expected":["neon","supabase"]}
+{"q":"firebase alternative open source","expected":["supabase"]}
+{"q":"supabase","expected":["supabase"]}
+{"q":"neon postgres","expected":["neon"]}
+{"q":"analytics database olap","expected":["duckdb","clickhouse"]}
+{"q":"duckdb","expected":["duckdb"]}
+{"q":"clickhouse","expected":["clickhouse"]}
+{"q":"redis alternative fast cache","expected":["dragonfly","dragonflydb"]}
+{"q":"database gui client sql","expected":["beekeeper-studio","drawdb"]}
+{"q":"database schema diagram tool","expected":["drawdb"]}
+{"q":"business intelligence dashboards","expected":["metabase","umami"]}
+{"q":"google analytics alternative privacy","expected":["umami"]}
+{"q":"airtable alternative open source","expected":["baserow","nocodb"]}
+{"q":"vector database rust","expected":["qdrant"]}
+{"q":"qdrant","expected":["qdrant"]}
+{"q":"screen recorder loom alternative","expected":["openscreen","recordly","obs-studio"]}
+{"q":"streaming software open source","expected":["obs-studio"]}
+{"q":"video editor lossless trim","expected":["losslesscut"]}
+{"q":"3d modeling software","expected":["blender","freecad"]}
+{"q":"cad parametric modeling","expected":["freecad"]}
+{"q":"digital painting app","expected":["krita"]}
+{"q":"audio editor open source","expected":["audacity"]}
+{"q":"whiteboard diagram tool","expected":["excalidraw"]}
+{"q":"excalidraw","expected":["excalidraw"]}
+{"q":"blender","expected":["blender"]}
+{"q":"open source emoji library","expected":["openmoji"]}
+{"q":"svg icon library open source","expected":["iconoir","mx-icons"]}
+{"q":"animation library react","expected":["motion","motion-primitives","componentry"]}
+{"q":"ui component library react tailwind","expected":["shadcn-ui","base-ui","astryx","lightswind-ui"]}
+{"q":"cms self hosted git","expected":["keystatic","directus","instatic"]}
+{"q":"static site generator docs","expected":["zensical"]}
+{"q":"localization translation platform","expected":["tolgee","libretranslate"]}
+{"q":"pdf editor merge split self hosted","expected":["stirling-pdf"]}
+{"q":"pdf parser markdown rust","expected":["pdf-inspector"]}
+{"q":"terminal pdf viewer","expected":["tdf"]}
+{"q":"rss feed reader self hosted","expected":["miniflux"]}
+{"q":"jira alternative open source","expected":["plane","itsaplan"]}
+{"q":"docusign alternative open source","expected":["documenso"]}
+{"q":"mailchimp newsletter self hosted","expected":["listmonk"]}
+{"q":"airdrop alternative cross platform","expected":["localsend"]}
+{"q":"localsend","expected":["localsend"]}
+{"q":"clipboard manager macos","expected":["maccy"]}
+{"q":"window manager macos","expected":["rectangle"]}
+{"q":"windows task manager alternative","expected":["argus"]}
+{"q":"linux system monitor terminal","expected":["btop"]}
+{"q":"system info cli fastfetch","expected":["fastfetch"]}
+{"q":"terminal file manager rust","expected":["yazi"]}
+{"q":"wayland tiling window manager","expected":["hyprland"]}
+{"q":"bootable usb tool","expected":["ventoy"]}
+{"q":"terminal emulator fast gpu","expected":["ghostty"]}
+{"q":"fast grep search cli rust","expected":["ripgrep"]}
+{"q":"formatter linter javascript rust","expected":["biome"]}
+{"q":"nextjs framework","expected":["next-js","nextjs","next.js"]}
+{"q":"fastify backend nodejs","expected":["fastify"]}
+{"q":"tailwind css framework","expected":["tailwindcss"]}
+{"q":"vite build tool","expected":["vite"]}
+{"q":"privacy browser open source","expected":["brave-browser","ladybird"]}
+{"q":"file sharing temporary self hosted","expected":["sharry"]}
+{"q":"handwriting font generator","expected":["handwrite"]}
+{"q":"robotics python algorithms","expected":["pythonrobotics"]}
+{"q":"human agent workspace relay","expected":["buzz"]}
+{"q":"parallel coding agents git worktree","expected":["superset-paradev","paradev","herdr"]}
+{"q":"agentic desktop workspace","expected":["ship-studio","openwork"]}
