@@ -112,7 +112,7 @@ export default function TermsPage() {
             <p style={{ margin: 0 }}>
               The public source code of {PRODUCT_NAME} is licensed under the{" "}
               <a
-                href="https://github.com/core-ctrl/Orbitfinds/blob/main/LICENSE"
+                href="https://github.com/TheOrbit-Org/Orbitfinds/blob/main/LICENSE"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ textDecoration: "underline", fontWeight: 600 }}

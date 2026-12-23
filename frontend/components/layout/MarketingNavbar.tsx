@@ -113,7 +113,7 @@ export function MarketingNavbar() {
             );
           })}
           <a
-            href="https://github.com/core-ctrl/Orbitfinds"
+            href="https://github.com/TheOrbit-Org/Orbitfinds"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Orbit Finds on GitHub"
@@ -138,7 +138,7 @@ export function MarketingNavbar() {
 
         <div className="ft-mobile-controls">
           <a
-            href="https://github.com/core-ctrl/Orbitfinds"
+            href="https://github.com/TheOrbit-Org/Orbitfinds"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Orbit Finds on GitHub"
