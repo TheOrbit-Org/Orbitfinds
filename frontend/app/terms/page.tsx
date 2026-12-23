@@ -145,7 +145,11 @@ export default function TermsPage() {
               For listing corrections, trademark concerns, security reports, or takedown requests, reach out via our{" "}
               <Link href="/contact" style={{ textDecoration: "underline", fontWeight: 600 }}>
                 Contact page
-              </Link>
+              </Link>{" "}
+              or email{" "}
+              <a href="mailto:admin@theorbit.in" style={{ textDecoration: "underline", fontWeight: 600 }}>
+                admin@theorbit.in
+              </a>
               .
             </p>
           </section>

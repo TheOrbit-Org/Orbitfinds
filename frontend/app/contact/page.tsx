@@ -51,7 +51,12 @@ function ContactContent() {
         Contact or report a listing
       </h1>
       <p style={{ color: "var(--text-2)", marginBottom: "24px" }}>
-        Flag broken links, licence changes, abandoned repositories, or reach the Orbit Finds maintainers.
+        Flag broken links, licence changes, abandoned repositories, or reach the Orbit Finds maintainers. For any
+        enquiries or help, email{" "}
+        <a href="mailto:admin@theorbit.in" style={{ textDecoration: "underline", fontWeight: 600, color: "var(--text)" }}>
+          admin@theorbit.in
+        </a>
+        .
       </p>
 
       {submitted ? (
@@ -62,7 +67,7 @@ function ContactContent() {
       ) : (
         <form onSubmit={handleSubmit} className="glass form-stack" style={{ padding: "26px", borderRadius: "16px" }}>
           {error && <div className="alert-box">{error}</div>}
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "12px" }}>
             <div>
               <label className="eyebrow" htmlFor="rep-kind" style={{ display: "block", marginBottom: "6px" }}>Topic</label>
               <select id="rep-kind" className="select-field" value={kind} onChange={(e) => setKind(e.target.value as typeof kind)}>

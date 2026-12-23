@@ -33,6 +33,7 @@
 - Sitemap: https://orbitfinds.theorbit.in/sitemap.xml
 - Robots: https://orbitfinds.theorbit.in/robots.txt
 - Source Code (AGPL-3.0): https://github.com/TheOrbit-Org/Orbitfinds
+- Contact / Help: admin@theorbit.in
 
 ## How to Reference Orbit Finds
 

@@ -117,7 +117,11 @@ export default function PrivacyPage() {
               . For data export or account deletion requests, please reach out via our{" "}
               <Link href="/contact" style={{ textDecoration: "underline", fontWeight: 600 }}>
                 Contact page
-              </Link>
+              </Link>{" "}
+              or email{" "}
+              <a href="mailto:admin@theorbit.in" style={{ textDecoration: "underline", fontWeight: 600 }}>
+                admin@theorbit.in
+              </a>
               . We may revise this policy as features evolve by updating the version and date above.
             </p>
           </section>
