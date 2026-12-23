@@ -67,6 +67,10 @@ export function ProjectCard({ project, featured = false }: { project: Project; f
   const isSaved = savedSlugs.includes(project.slug);
   const isVerified =
     project.verification?.repositoryVerified && project.verification?.officialWebsiteChecked;
+  const needsVerifyNotice =
+    project.verification?.licenceChecked === false ||
+    /^(other|unknown|none|missing|noassertion)/i.test((project.licence || "").trim()) ||
+    /\b(missing|caution|unverified)\b/i.test(`${project.licence || ""} ${project.verification?.notes || ""}`);
 
   function handleSaveClick(e: React.MouseEvent) {
     e.preventDefault();
@@ -101,12 +105,21 @@ export function ProjectCard({ project, featured = false }: { project: Project; f
           </Link>
 
           <Link href={`/project/${project.slug}`} style={{ padding: "14px 18px 18px", display: "block" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "8px", fontSize: "11.5px", color: "var(--text-2)", marginBottom: "6px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "8px", fontSize: "11.5px", color: "var(--text-2)", marginBottom: "6px", flexWrap: "wrap" }}>
               <span>{project.category}</span>
               <span>·</span>
               <span>{project.licence}</span>
               <span>·</span>
               <span>{project.pricing} ↗</span>
+              {needsVerifyNotice && (
+                <span
+                  className="badge badge-warning"
+                  title="Non-standard or unverified licence — review source and release before installing."
+                  style={{ fontSize: "10px", padding: "1px 7px" }}
+                >
+                  ⚠ Verify before download
+                </span>
+              )}
             </div>
             <h3
               style={{
@@ -169,9 +182,18 @@ export function ProjectCard({ project, featured = false }: { project: Project; f
             <h3 style={{ margin: 0, fontSize: "15.5px", fontWeight: 650, letterSpacing: "-0.02em", color: "var(--text)" }}>
               {project.name}
             </h3>
-            {isVerified && (
+            {isVerified && !needsVerifyNotice && (
               <span title="Repository and official website verified" style={{ color: "var(--success)", display: "inline-flex" }}>
                 <ShieldCheckGlyph className="w-3.5 h-3.5" />
+              </span>
+            )}
+            {needsVerifyNotice && (
+              <span
+                className="badge badge-warning"
+                title="Non-standard or unverified licence — review source and release before installing."
+                style={{ fontSize: "10px", padding: "1px 7px" }}
+              >
+                ⚠ Verify before download
               </span>
             )}
             {project.editorsPick && (
