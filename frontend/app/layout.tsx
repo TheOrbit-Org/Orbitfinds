@@ -84,6 +84,9 @@ const SITE_JSON_LD = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-theme="light" data-scroll-behavior="smooth">
+      <head>
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="Orbit Finds LLM Guide" />
+      </head>
       <body>
         <script
           type="application/ld+json"
