@@ -39,9 +39,9 @@ jobs:
           MONGODB_USERS_DB_NAME: ${{ secrets.MONGODB_USERS_DB_NAME || 'orbit_users' }}
           MONGODB_CATALOG_URI: ${{ secrets.MONGODB_CATALOG_URI || secrets.MONGODB_URI }}
           MONGODB_CATALOG_DB_NAME: ${{ secrets.MONGODB_CATALOG_DB_NAME || secrets.MONGODB_DB_NAME || 'orbit_catalog' }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_CLIENT_ID: ${{ secrets.GITHUB_CLIENT_ID }}
-          GITHUB_CLIENT_SECRET: ${{ secrets.GITHUB_CLIENT_SECRET }}
+          GITHUB_TOKEN: ${{ secrets.ORBIT_GITHUB_TOKEN || github.token }}
+          GITHUB_CLIENT_ID: ${{ secrets.ORBIT_GITHUB_CLIENT_ID }}
+          GITHUB_CLIENT_SECRET: ${{ secrets.ORBIT_GITHUB_CLIENT_SECRET }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: npm run job:discover
       - name: Sync daily GitHub Trending repositories
@@ -53,5 +53,5 @@ jobs:
           MONGODB_USERS_DB_NAME: ${{ secrets.MONGODB_USERS_DB_NAME || 'orbit_users' }}
           MONGODB_CATALOG_URI: ${{ secrets.MONGODB_CATALOG_URI || secrets.MONGODB_URI }}
           MONGODB_CATALOG_DB_NAME: ${{ secrets.MONGODB_CATALOG_DB_NAME || secrets.MONGODB_DB_NAME || 'orbit_catalog' }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.ORBIT_GITHUB_TOKEN || github.token }}
         run: npm run job:trending
