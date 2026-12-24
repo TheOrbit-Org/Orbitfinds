@@ -11,19 +11,27 @@ export const metadata: Metadata = {
   metadataBase: new URL(APP_URL),
   applicationName: PRODUCT_NAME,
   title: {
-    default: `${PRODUCT_NAME} — Discover Verified Open-Source & Free Tools`,
+    default: `${PRODUCT_NAME} — Open-Source Repo Search Engine & Free Tools Directory`,
     template: `%s | ${PRODUCT_NAME}`,
   },
-  description: PRODUCT_TAGLINE,
+  description:
+    "Search 475+ verified open-source repositories, GitHub tools, local AI models, public APIs, and self-hosted alternatives by plain-language intent. Orbit Finds is a fast, licence-checked repo search engine updated daily.",
   keywords: [
     "Orbit Finds",
+    "repo search engine",
+    "repository search engine",
+    "open source search engine",
+    "GitHub repo search",
+    "find open source repos",
     "open source software directory",
     "open source alternatives",
+    "alternative finder",
     "free developer tools",
     "self-hosted software",
     "local AI models",
     "free APIs",
     "free domains",
+    "gaming open source tools",
     "privacy tools",
   ],
   robots: {
@@ -40,14 +48,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: PRODUCT_NAME,
-    title: `${PRODUCT_NAME} — Discover Verified Open-Source & Free Tools`,
-    description: PRODUCT_TAGLINE,
+    title: `${PRODUCT_NAME} — Open-Source Repo Search Engine & Free Tools Directory`,
+    description:
+      "Search 475+ verified open-source repositories, GitHub tools, local AI models, public APIs, and self-hosted alternatives by plain-language intent.",
     url: APP_URL,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PRODUCT_NAME} — Discover Verified Open-Source & Free Tools`,
-    description: PRODUCT_TAGLINE,
+    title: `${PRODUCT_NAME} — Open-Source Repo Search Engine & Free Tools Directory`,
+    description:
+      "Search 475+ verified open-source repositories, GitHub tools, local AI models, public APIs, and self-hosted alternatives by plain-language intent.",
   },
   alternates: {
     canonical: "/",
@@ -60,12 +70,30 @@ const SITE_JSON_LD = {
     {
       "@type": "WebSite",
       name: PRODUCT_NAME,
+      alternateName: ["OrbitFinds", "Orbit Finds Repo Search Engine", "Orbit Discovery"],
       url: APP_URL,
-      description: PRODUCT_TAGLINE,
+      description:
+        "Open-source repository search engine for discovering verified GitHub repos, local AI tools, public APIs, self-hosted software, and free developer resources by intent.",
+      inLanguage: "en",
       potentialAction: {
         "@type": "SearchAction",
         target: `${APP_URL}/discover?q={search_term_string}`,
         "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "WebApplication",
+      name: PRODUCT_NAME,
+      url: APP_URL,
+      applicationCategory: "DeveloperApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      description:
+        "Intent-based open-source repository search engine with licence verification, caution auditing, and daily GitHub Trending sync.",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
       },
     },
     {

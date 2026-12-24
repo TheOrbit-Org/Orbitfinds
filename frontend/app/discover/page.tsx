@@ -5,22 +5,33 @@ import { MarketingFooter } from "@/components/layout/MarketingFooter";
 import { MarketingNavbar } from "@/components/layout/MarketingNavbar";
 
 export const metadata: Metadata = {
-  title: "Discover Open-Source Software, AI Tools & Free APIs",
+  title: "Open-Source Repo Search Engine — Browse Software, AI Tools & Free APIs",
   description:
-    "Search 475+ verified open-source tools, local AI models, public APIs, and self-hosted software by intent, technology, or licence.",
+    "Search 475+ verified GitHub repositories, open-source alternatives, local AI models, public APIs, and self-hosted software by plain-language intent, category, or licence.",
   keywords: [
+    "repo search engine",
+    "open source search engine",
+    "GitHub repository finder",
     "open source alternatives",
     "free software directory",
     "self-hosted apps",
     "local AI tools",
     "free APIs",
     "developer tools",
+    "gaming open source",
   ],
   openGraph: {
-    title: "Discover Open-Source Software, AI Tools & Free APIs",
+    title: "Open-Source Repo Search Engine — Orbit Finds",
     description:
-      "Search 475+ verified open-source tools, local AI models, public APIs, and self-hosted software by intent, technology, or licence.",
+      "Search 475+ verified GitHub repositories, open-source alternatives, local AI models, public APIs, and self-hosted software by plain-language intent.",
     type: "website",
+    url: "/discover",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Open-Source Repo Search Engine — Orbit Finds",
+    description:
+      "Search 475+ verified GitHub repositories, open-source alternatives, local AI models, public APIs, and self-hosted software.",
   },
   alternates: { canonical: "/discover" },
 };

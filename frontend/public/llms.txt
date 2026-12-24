@@ -1,6 +1,6 @@
 # Orbit Finds
 
-> Orbit Finds (https://orbitfinds.theorbit.in) is an open-source software discovery platform for finding verified open-source tools, local AI runtimes, self-hosted applications, public APIs, gaming tools, and genuinely free developer services—searchable by plain-language intent instead of popularity alone.
+> Orbit Finds (https://orbitfinds.theorbit.in) is a free, open-source **repository search engine** (repo search engine) for finding verified open-source GitHub repos, local AI runtimes, self-hosted applications, public APIs, gaming tools, and genuinely free developer services—searchable by plain-language intent instead of stars or popularity alone.
 
 ## Public Pages
 
